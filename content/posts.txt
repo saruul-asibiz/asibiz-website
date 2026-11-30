@@ -15,6 +15,11 @@
 #
 # The label under each picture (Facebook or Instagram) is chosen automatically from the link.
 
+link: https://www.instagram.com/p/DgWXf6cvVI3/
+image: Color_tuned_takai.png
+title: ウズベキスタンのパン、沖縄に上陸！ふるさとのパンやお菓子が、沖縄で働くウズベキスタン出身のみなさんに笑顔を届けました。
+title_en: Uzbek bread has landed in Okinawa! A taste of home brought smiles to Uzbek people living and working in Okinawa.
+
 link: https://www.instagram.com/p/DgJ7Cvev17T/
 image: slide-1_asibiz_website.png
 title: 新しいホームページを公開しました🎉
@@ -29,13 +34,3 @@ link: https://www.facebook.com/photo.php?fbid=122187462032322283&set=pb.61559668
 image: asibiz2.jpg
 title: ネパールから由布島へ！特定技能で新たな挑戦がスタート
 title_en: From Nepal to Yubu Island! A new start as a Specified Skilled Worker
-
-link: https://www.facebook.com/photo.php?fbid=122185860506322283&set=pb.61559668501570.-2207520000&type=3
-image: asibiz3.jpg
-title: ミナミホールディングスと連携！特定技能「自動車運送業」のドライバー育成・紹介体制を構築しました
-title_en: Partnering with Minami Holdings to train and place drivers in the "automobile transport" field
-
-link: https://www.instagram.com/p/DRYZN2nk7_5/
-image: nepal.jpg
-title: 留学時代の街・糸満におかえりなさい！インドネシア出身の介護人材が特定技能で再来日
-title_en: Welcome back to Itoman! A caregiver from Indonesia returns to the town where she studied
