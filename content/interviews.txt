@@ -20,6 +20,11 @@ title: ネパールから沖縄へ。飲食店で働き始めた1人
 title_en: Nepal to Okinawa: Starting Work at a Restaurant
 image: Nepal_thumbnail_B_sunny_1080x1920.png
 
+# link: https://www.instagram.com/reel/DfWNon_z70c/
+title: スリランカから沖縄へ。介護の現場で働く2人
+title_en: From Sri Lanka to Okinawa: Two Workers in Nursing Care
+image: thumbnail_srilanka_caregiver_papercut.png
+
 # link: https://www.instagram.com/p/DfWnEYaT4SM/
 title: 図面は日本語。ウズベキスタン出身の設計スタッフが働く沖縄のオフィス
 title_en: Drawings in Japanese: An Uzbek Design Staffer in an Okinawa Office
@@ -54,11 +59,6 @@ image: thumbnail_interview_group_daytime.png
 title: スリランカから沖縄へ。介護の現場で働く2人の想い
 title_en: From Sri Lanka to Okinawa: Two Caregivers and Why They Do This Work
 image: thumbnail_srilanka_2people_notag.png
-
-# link: https://www.instagram.com/reel/DfWNon_z70c/
-title: スリランカから沖縄へ。介護の現場で働く2人
-title_en: From Sri Lanka to Okinawa: Two Workers in Nursing Care
-image: thumbnail_srilanka_caregiver_papercut.png
 
 # link: https://www.instagram.com/p/DfWnEYaT4SM/
 title: インドネシアから3人。日本のホテルで働きたい理由
