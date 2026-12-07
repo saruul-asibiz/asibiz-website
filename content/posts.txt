@@ -16,7 +16,7 @@
 # The label under each picture (Facebook or Instagram) is chosen automatically from the link.
 
 link: https://www.facebook.com/photo?fbid=122233316276322283&set=a.122123554274322283
-image: 944807604_17969250648250373_5627816165064550630_n.jpg
+image: uzbek.jpg
 title: 弊社のウズベキスタンでの取り組み☺️ウズベキスタン🇺🇿に通って５年ようやく少し形になってきました。
 title_en: Our company's initiatives in Uzbekistan ☺️. After traveling back and forth to Uzbekistan 🇺🇿 for five years, things are finally starting to take shape a bit.
 
