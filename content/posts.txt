@@ -15,6 +15,11 @@
 #
 # The label under each picture (Facebook or Instagram) is chosen automatically from the link.
 
+link: https://www.facebook.com/photo?fbid=122233316276322283&set=a.122123554274322283
+image: 944807604_17969250648250373_5627816165064550630_n.jpg
+title: 弊社のウズベキスタンでの取り組み☺️ウズベキスタン🇺🇿に通って５年ようやく少し形になってきました。
+title_en: Our company's initiatives in Uzbekistan ☺️. After traveling back and forth to Uzbekistan 🇺🇿 for five years, things are finally starting to take shape a bit.
+
 link: https://www.instagram.com/p/DgWXf6cvVI3/
 image: Color_tuned_takai.png
 title: ウズベキスタンのパン、沖縄に上陸！ふるさとのパンやお菓子が、沖縄で働くウズベキスタン出身のみなさんに笑顔を届けました。
@@ -29,8 +34,3 @@ link: https://www.facebook.com/photo.php?fbid=122130156344322283&set=pb.61559668
 image: asibiz1.jpg
 title: ウズベキスタン政府と送出協定を締結！現地出張レポート
 title_en: We signed a sending agreement with the Government of Uzbekistan! Our trip report
-
-link: https://www.facebook.com/photo.php?fbid=122187462032322283&set=pb.61559668501570.-2207520000&type=3
-image: asibiz2.jpg
-title: ネパールから由布島へ！特定技能で新たな挑戦がスタート
-title_en: From Nepal to Yubu Island! A new start as a Specified Skilled Worker
