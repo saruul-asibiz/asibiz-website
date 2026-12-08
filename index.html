@@ -237,6 +237,8 @@ form{padding:40px;border:var(--border);border-radius:var(--radius-l);background:
 .consent input{flex:none;margin:3px 0 0;width:22px;height:22px;accent-color:var(--ink)}
 form .btn{width:100%}
 .form-note{font-size:14px;font-weight:700;min-height:1em}
+.form-nosales{margin:0;font-size:13px;line-height:1.6;color:var(--ink-2)}
+.hp{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
 .form-note.ok{color:var(--mint-700)}.form-note.err{color:var(--red-700)}
 
 /* ===== company ===== */
@@ -1709,16 +1711,18 @@ html,body{overscroll-behavior-y:none}
       <div class="field"><label for="f-topic">ご相談の種類 <span class="req">必須</span></label>
         <select id="f-topic" name="ご相談の種類" required="">
           <option value="">選択してください</option>
-          <option>特定技能の人材紹介・登録支援</option>
-          <option>技術・人文知識・国際業務（技人国）</option>
-          <option>インターンシップ</option>
+          <option value="特定技能の人材紹介・登録支援">特定技能の人材紹介・登録支援</option>
+          <option value="技術・人文知識・国際業務（技人国）">技術・人文知識・国際業務（技人国）</option>
+          <option value="インターンシップ">インターンシップ</option>
           
-          <option>その他</option>
+          <option value="その他">その他</option>
         </select>
       </div>
       <div class="field"><label for="f-message">ご相談内容 <span class="req">必須</span></label><textarea id="f-message" name="ご相談内容" required="" placeholder="例：介護分野で特定技能の人材を2名採用したい"></textarea></div>
+      <p class="form-nosales">※営業・勧誘目的のお問い合わせはご遠慮ください。</p>
       <label class="consent"><input type="checkbox" name="個人情報の取扱いに同意" value="同意する" required=""><span>ご入力いただいた個人情報は、お問い合わせへの回答のみに利用します。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</span></label>
-      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <input type="hidden" name="_t" value="">
       <button class="btn l" type="submit">送信する <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>
       <p class="form-note" role="status" aria-live="polite"></p>
     </form>
@@ -1916,9 +1920,14 @@ html,body{overscroll-behavior-y:none}
              : { sending: 'Sending…', ok: 'Thank you. Your message has been sent, and we will get back to you soon.',
                  err: 'Sorry, your message could not be sent. Please call +81 98-890-7701 or email info@japanasia.biz.' };
   function say(text, cls) { if (!note) return; note.textContent = text; note.className = 'form-note' + (cls ? ' ' + cls : ''); }
+  var t0 = Date.now();   /* when the page opened: people need more than 3 seconds to fill in the form */
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (btn && btn.disabled) return;
+    var spent = Date.now() - t0, trap = form.querySelector('[name="_gotcha"]'), tf = form.querySelector('[name="_t"]');
+    if (tf) tf.value = String(spent);
+    /* spam: the hidden trap field was filled in, or the form was sent too fast. Show the normal thank-you but send nothing. */
+    if ((trap && trap.value) || spent < 3000) { form.reset(); say(T.ok, 'ok'); return; }
     if (btn) btn.disabled = true;
     say(T.sending, '');
     var body = new URLSearchParams(new FormData(form));
