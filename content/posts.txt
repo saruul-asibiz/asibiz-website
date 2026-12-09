@@ -15,6 +15,11 @@
 #
 # The label under each picture (Facebook or Instagram) is chosen automatically from the link.
 
+link: https://www.instagram.com/p/DgrVWt6hGjQ/?img_index=1
+image: imi1.jpg
+title: 来日4か月（取材時）のアブロルさん。現在、沖縄の建設現場で施工管理として働いています。
+title_en: Four months after arriving in Japan, Abror was interviewed about his construction management job in Okinawa.
+
 link: https://www.facebook.com/photo?fbid=122233316276322283&set=a.122123554274322283
 image: uzbek.jpg
 title: 弊社のウズベキスタンでの取り組み☺️ウズベキスタン🇺🇿に通って５年ようやく少し形になってきました。
@@ -29,8 +34,3 @@ link: https://www.instagram.com/p/DgJ7Cvev17T/
 image: slide-1_asibiz_website.png
 title: 新しいホームページを公開しました🎉
 title_en: Our website is live
-
-link: https://www.facebook.com/photo.php?fbid=122130156344322283&set=pb.61559668501570.-2207520000&type=3
-image: asibiz1.jpg
-title: ウズベキスタン政府と送出協定を締結！現地出張レポート
-title_en: We signed a sending agreement with the Government of Uzbekistan! Our trip report
