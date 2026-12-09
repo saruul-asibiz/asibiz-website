@@ -1022,6 +1022,9 @@ body:lang(en),.dc-root:lang(en){font-family:var(--font-sans);line-height:1.65}
 #flow .pin-on .steps h3{font-size:17px}
 #flow .pin-on .flow-total{margin-top:14px;padding:12px 20px}
 #flow .pin-on .head{margin-bottom:34px}
+/* 2026-12-09: while pinned, the cards don't use the scroll-in rise (it is measured from the unshrunk position and pushed the bottom row down) */
+.sc .pin-on .steps > li,.sc .pin-on .steps .step-art{animation:none}
+.sc .pin-on .steps > li.on{animation:step-pop .55s var(--ease-bounce)}
 @media (max-width:700px){.flow-meter{margin:-8px 0 16px;gap:14px}.fm-dots i{width:16px;height:16px}.flow-meter .pin-count .pc-n,.pin-count .pc-n{font-size:44px}.pin-count .pc-of{font-size:20px}.pin-steps::before,.pin-steps::after{left:28px}}
 @media (prefers-reduced-motion: reduce){.pin-steps li,.steps li,.pin-steps::after,.fm-dots::after{transition:none!important}}
 
@@ -1964,10 +1967,16 @@ html,body{overscroll-behavior-y:none}
     document.documentElement.style.setProperty('--pin-top', topPx + 'px');
     blocks.forEach(function (b) {
       /* measure in the compact pinned layout, then keep it only if the whole block fits on screen */
-      b.t.style.height = ''; b.t.classList.add('pin-on');
-      var fits = b.stage.offsetHeight <= window.innerHeight - topPx - 12 && window.innerWidth > 700;
+      b.t.style.height = ''; b.stage.style.transform = ''; b.stage.style.marginBottom = ''; b.t.classList.add('pin-on');
+      /* 2026-12-09: if the block is a little taller than the screen (laptops, or the longer English text),
+         shrink it to fit (down to 75%) instead of giving up on the pinned steps */
+      var h = b.stage.offsetHeight, sc = Math.min(1, (window.innerHeight - topPx - 12) / h);
+      var fits = sc >= 0.75 && window.innerWidth > 700;
       b.pin = fits;
-      if (fits) { b.dist = window.innerHeight * STEP * b.n; b.t.style.height = (b.stage.offsetHeight + b.dist) + 'px'; }
+      if (fits) {
+        if (sc < 1) { b.stage.style.transformOrigin = '50% 0'; b.stage.style.transform = 'scale(' + sc.toFixed(3) + ')'; b.stage.style.marginBottom = (-h * (1 - sc)).toFixed(1) + 'px'; }
+        b.dist = window.innerHeight * STEP * b.n; b.t.style.height = (h * sc + b.dist) + 'px';
+      }
       else b.t.classList.remove('pin-on');
     });
     update();
