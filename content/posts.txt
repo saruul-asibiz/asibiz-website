@@ -15,6 +15,11 @@
 #
 # The label under each picture (Facebook or Instagram) is chosen automatically from the link.
 
+link: https://www.instagram.com/p/DgtfcRmB2me/
+image: uzbek_expands.png
+title: ウズベキスタンで、日本で働くための人材育成が広がっています。
+title_en: Human resource development for working in Japan is expanding in Uzbekistan.
+
 link: https://www.instagram.com/p/DgrVWt6hGjQ/?img_index=1
 image: imi1.jpg
 title: 来日4か月（取材時）のアブロルさん。現在、沖縄の建設現場で施工管理として働いています。
@@ -29,8 +34,3 @@ link: https://www.instagram.com/p/DgWXf6cvVI3/
 image: Color_tuned_takai.png
 title: ウズベキスタンのパン、沖縄に上陸！ふるさとのパンやお菓子が、沖縄で働くウズベキスタン出身のみなさんに笑顔を届けました。
 title_en: Uzbek bread has landed in Okinawa! A taste of home brought smiles to Uzbek people living and working in Okinawa.
-
-link: https://www.instagram.com/p/DgJ7Cvev17T/
-image: slide-1_asibiz_website.png
-title: 新しいホームページを公開しました🎉
-title_en: Our website is live
