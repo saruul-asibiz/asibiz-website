@@ -20,15 +20,15 @@ title: スリランカから沖縄へ。宿泊とビルクリーニングの仕�
 title_en: From Sri Lanka to Okinawa: Accommodation and Building Cleaning Work
 image: SriLanka_resortlife_thumbnail_postcard_bright_1080x1920.png
 
-# link: https://www.instagram.com/p/DfWm01FzFrd/
-title: スリランカから沖縄へ。介護の現場で働く2人の想い
-title_en: From Sri Lanka to Okinawa: Two Caregivers and Why They Do This Work
-image: saisekai_updated.png
-
 # link: https://www.instagram.com/p/DfWnEYaT4SM/
 title: 図面は日本語。ウズベキスタン出身の設計スタッフが働く沖縄のオフィス
 title_en: Drawings in Japanese: An Uzbek Design Staffer in an Okinawa Office
 image: musrimu.webp
+
+# link: https://www.instagram.com/p/DfWm01FzFrd/
+title: スリランカから沖縄へ。介護の現場で働く2人の想い
+title_en: From Sri Lanka to Okinawa: Two Caregivers and Why They Do This Work
+image: saisekai_updated.png
 
 # link: https://www.instagram.com/reel/DfWOQwlziBC/
 title: ウズベキスタンから来た2人。沖縄の設備会社で働く今
