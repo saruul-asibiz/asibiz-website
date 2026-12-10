@@ -28,7 +28,7 @@ image: saisekai_updated.png
 # link: https://www.instagram.com/p/DfWnEYaT4SM/
 title: 図面は日本語。ウズベキスタン出身の設計スタッフが働く沖縄のオフィス
 title_en: Drawings in Japanese: An Uzbek Design Staffer in an Okinawa Office
-image: Muslim_thumbnail_C_skypop_1080x1920.png
+image: musrimu.webp
 
 # link: https://www.instagram.com/reel/DfWOQwlziBC/
 title: ウズベキスタンから来た2人。沖縄の設備会社で働く今
