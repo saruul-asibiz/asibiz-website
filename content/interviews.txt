@@ -15,10 +15,10 @@ title: ウズベキスタンから沖縄へ。建設現場を支える施工管�
 title_en: From Uzbekistan to Okinawa: Managing a Construction Site
 image: Uzbek_thumbnail_survey_blueprint_1080x1920.png
 
-# link: https://www.instagram.com/reel/DfWNtx6T4o6/
-title: ネパールから沖縄へ。飲食店で働き始めた1人
-title_en: Nepal to Okinawa: Starting Work at a Restaurant
-image: Nepal_thumbnail_B_sunny_1080x1920.png
+# link: https://www.instagram.com/p/DfWnEYaT4SM/
+title: スリランカから沖縄へ。宿泊とビルクリーニングの仕事
+title_en: From Sri Lanka to Okinawa: Accommodation and Building Cleaning Work
+image: SriLanka_resortlife_thumbnail_postcard_bright_1080x1920.png
 
 # link: https://www.instagram.com/p/DfWm01FzFrd/
 title: スリランカから沖縄へ。介護の現場で働く2人の想い
@@ -45,10 +45,10 @@ title: ネパールから4人、沖縄に到着。空港で聞いた今の気持
 title_en: Four from Nepal Arrive in Okinawa: Their Feelings at the Airport
 image: thumbnail_nepal_airport_interview.png
 
-# link: https://www.instagram.com/p/DfWnEYaT4SM/
-title: スリランカから沖縄へ。宿泊とビルクリーニングの仕事
-title_en: From Sri Lanka to Okinawa: Accommodation and Building Cleaning Work
-image: SriLanka_resortlife_thumbnail_postcard_bright_1080x1920.png
+# link: https://www.instagram.com/reel/DfWNtx6T4o6/
+title: ネパールから沖縄へ。飲食店で働き始めた1人
+title_en: Nepal to Okinawa: Starting Work at a Restaurant
+image: Nepal_thumbnail_B_sunny_1080x1920.png
 
 # link: https://www.instagram.com/p/DfWmE1NT8Lq/
 title: ネパールから5人、沖縄へ。ビルクリーニングを始める2人の今
