@@ -15,10 +15,10 @@ title: ウズベキスタンから沖縄へ。建設現場を支える施工管�
 title_en: From Uzbekistan to Okinawa: Managing a Construction Site
 image: Uzbek_thumbnail_survey_blueprint_1080x1920.png
 
-# link: https://www.instagram.com/p/DfWnEYaT4SM/
+link: https://www.instagram.com/p/Dg6aeeIH9yb/
 title: スリランカから沖縄へ。宿泊とビルクリーニングの仕事
 title_en: From Sri Lanka to Okinawa: Accommodation and Building Cleaning Work
-image: SriLanka_resortlife_thumbnail_postcard_bright_1080x1920.png
+image: resortlife.png
 
 # link: https://www.instagram.com/p/DfWnEYaT4SM/
 title: 図面は日本語。ウズベキスタン出身の設計スタッフが働く沖縄のオフィス
