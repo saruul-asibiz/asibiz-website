@@ -15,6 +15,11 @@
 #
 # The label under each picture (Facebook or Instagram) is chosen automatically from the link.
 
+link: https://www.instagram.com/p/Dg9IPWIpYDh/
+image: S__753667.jpg
+title: 沖縄に到着した日の様子をご紹介します！
+title_en: Here is a look at the day we arrived in Okinawa!
+
 link: https://www.instagram.com/p/DgtfcRmB2me/
 image: uzbek_expands.png
 title: ウズベキスタンで、日本で働くための人材育成が広がっています。
@@ -29,8 +34,3 @@ link: https://www.facebook.com/photo?fbid=122233316276322283&set=a.1221235542743
 image: uzbek.jpg
 title: 弊社のウズベキスタンでの取り組み☺️ウズベキスタン🇺🇿に通って５年ようやく少し形になってきました。
 title_en: Our company's initiatives in Uzbekistan ☺️. After traveling back and forth to Uzbekistan 🇺🇿 for five years, things are finally starting to take shape a bit.
-
-link: https://www.instagram.com/p/DgWXf6cvVI3/
-image: Color_tuned_takai.png
-title: ウズベキスタンのパン、沖縄に上陸！ふるさとのパンやお菓子が、沖縄で働くウズベキスタン出身のみなさんに笑顔を届けました。
-title_en: Uzbek bread has landed in Okinawa! A taste of home brought smiles to Uzbek people living and working in Okinawa.
