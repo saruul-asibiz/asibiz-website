@@ -1433,6 +1433,11 @@ html,body{overscroll-behavior-y:none}
 @keyframes soon-tape{to{transform:translateX(-50%)}}
 @keyframes soon-holes{to{background-position:20px 0}}
 .reel.soon .reel-body small{color:var(--ink)}
+/* 2026-12-16: film strip moved under the picture */
+.reel.soon .reel-body .soon-tape{position:relative;left:auto;right:auto;top:auto;flex:0 0 auto;transform:none;height:40px;margin:-16px -18px 10px;z-index:auto}
+.reel.soon .reel-body .soon-tape::before{top:3px}.reel.soon .reel-body .soon-tape::after{bottom:3px}
+.reel.soon .reel-body .soon-trk span{height:22px;font-size:11px;padding:0 9px}
+.reel.soon .reel-media img{filter:none}
 @media (prefers-reduced-motion:reduce){.soon-trk,.soon-tape::before,.soon-tape::after{animation:none!important}}
 
 /* ===== 2026-11-24: footer map (partner countries -> Okinawa) ===== */
@@ -1895,18 +1900,17 @@ html,body{overscroll-behavior-y:none}
         var m = el('span', 'reel-media'), src = pic(p);
         if (src) { var im = el('img'); im.src = src; im.alt = ''; im.loading = 'lazy'; im.decoding = 'async'; m.appendChild(im); }
         if (soon) {
-          m.appendChild(el('span', 'soon-shade'));
           var tape = el('span', 'soon-tape'), trk = el('span', 'soon-trk');
           tape.setAttribute('aria-hidden', 'true');
           for (var k = 0; k < 8; k++) { trk.appendChild(el('span', null, 'COMING SOON')); trk.appendChild(el('span', null, '近日公開')); }
-          tape.appendChild(trk); m.appendChild(tape);
+          tape.appendChild(trk);
         } else {
             var pl = el('span', 'reel-play'); if (PLAY) pl.appendChild(PLAY.cloneNode(true)); m.appendChild(pl);
         }
         var b = el('span', 'reel-body');
+        if (soon) b.appendChild(tape); /* film strip sits under the picture, so it never covers faces or text */
         b.appendChild(el('b', null, t[0] || (ja ? 'インタビュー' : 'Interview')));
-        if (soon) b.appendChild(el('small', null, ja ? '近日公開 · Coming soon' : 'Coming soon'));
-        else if (t[1]) b.appendChild(el('small', null, t[1]));
+        if (!soon && t[1]) b.appendChild(el('small', null, t[1]));
         a.appendChild(m); a.appendChild(b); f.appendChild(a);
       });
       reels.textContent = ''; reels.appendChild(f);
