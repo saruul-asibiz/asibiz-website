@@ -264,6 +264,8 @@ form{padding:40px;border:var(--border);border-radius:var(--radius-l);background:
 form .btn{width:100%}
 .form-note{font-size:14px;font-weight:700;min-height:1em}
 .form-nosales{margin:0;font-size:13px;line-height:1.6;color:var(--ink-2)}
+.topic-sales{margin:8px 0 0;padding:10px 14px;border:var(--border);border-radius:12px;background:var(--paper-2);font-size:13px;font-weight:700;line-height:1.6;color:var(--ink)}
+.topic-sales[hidden]{display:none}
 .hp{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
 .form-note.ok{color:var(--mint-700)}.form-note.err{color:var(--red-700)}
 
@@ -1751,10 +1753,12 @@ html,body{overscroll-behavior-y:none}
           <option value="インターンシップ">インターンシップ</option>
           
           <option value="その他">その他</option>
+          <option value="営業・ご提案">営業・ご提案</option>
         </select>
+        <p class="topic-sales" id="topic-sales" hidden>営業・ご提案は、担当者がメールで確認します。すべてにはご返信できない場合がございます。</p>
       </div>
       <div class="field"><label for="f-message">ご相談内容 <span class="req">必須</span></label><textarea id="f-message" name="ご相談内容" required="" placeholder="例：介護分野で特定技能の人材を2名採用したい"></textarea></div>
-      <p class="form-nosales">※営業・勧誘目的のお問い合わせはご遠慮ください。</p>
+      <p class="form-nosales">※営業・ご提案の方は、ご相談の種類で「営業・ご提案」をお選びください。</p>
       <label class="consent"><input type="checkbox" name="個人情報の取扱いに同意" value="同意する" required=""><span>ご入力いただいた個人情報は、お問い合わせへの回答のみに利用します。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</span></label>
       <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
       <input type="hidden" name="_t" value="">
@@ -2202,5 +2206,6 @@ html,body{overscroll-behavior-y:none}
   upd();
 })();
 </script>
+<script>(function(){var s=document.getElementById('f-topic'),n=document.getElementById('topic-sales');if(!s||!n)return;function u(){n.hidden=!/営業|Sales/.test(s.value)}s.addEventListener('change',u);u()})()</script>
 </body>
 </html>

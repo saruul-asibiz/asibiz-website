@@ -264,6 +264,8 @@ form{padding:40px;border:var(--border);border-radius:var(--radius-l);background:
 form .btn{width:100%}
 .form-note{font-size:14px;font-weight:700;min-height:1em}
 .form-nosales{margin:0;font-size:13px;line-height:1.6;color:var(--ink-2)}
+.topic-sales{margin:8px 0 0;padding:10px 14px;border:var(--border);border-radius:12px;background:var(--paper-2);font-size:13px;font-weight:700;line-height:1.6;color:var(--ink)}
+.topic-sales[hidden]{display:none}
 .hp{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
 .form-note.ok{color:var(--mint-700)}.form-note.err{color:var(--red-700)}
 
@@ -1752,10 +1754,12 @@ html,body{overscroll-behavior-y:none}
           <option value="Internships">Internships</option>
           
           <option value="Other">Other</option>
+          <option value="Sales / business proposal">Sales / business proposal</option>
         </select>
+        <p class="topic-sales" id="topic-sales" hidden>Our staff review sales and business proposals by email. We may not be able to reply to every message.</p>
       </div>
       <div class="field"><label for="f-message">Message <span class="req">Required</span></label><textarea id="f-message" name="message" required="" placeholder="e.g. We'd like to hire two Specified Skilled Workers in nursing care."></textarea></div>
-      <p class="form-nosales">※ Please do not use this form for sales or solicitation.</p>
+      <p class="form-nosales">※ For sales or business proposals, please choose "Sales / business proposal" as the topic.</p>
       <label class="consent"><input type="checkbox" name="privacy_consent" value="agreed" required=""><span>We will use your personal information only to reply to your inquiry. See our <a href="privacy.html">privacy policy</a>.</span></label>
       <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
       <input type="hidden" name="_t" value="">
@@ -2203,5 +2207,6 @@ html,body{overscroll-behavior-y:none}
   upd();
 })();
 </script>
+<script>(function(){var s=document.getElementById('f-topic'),n=document.getElementById('topic-sales');if(!s||!n)return;function u(){n.hidden=!/営業|Sales/.test(s.value)}s.addEventListener('change',u);u()})()</script>
 </body>
 </html>
