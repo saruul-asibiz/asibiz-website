@@ -15,6 +15,11 @@
 #
 # The label under each picture (Facebook or Instagram) is chosen automatically from the link.
 
+link: https://www.instagram.com/p/Dg_jXdLvD3h/?img_index=1
+image: 1216A.png
+title: 外食業の「育成就労」受入れルールが公表されました。
+title_en: The acceptance rules for the 'Ikusei Shuro' (Training and Employment) program in the food service industry have been announced.
+
 link: https://www.instagram.com/p/Dg9IPWIpYDh/
 image: S__753667.jpg
 title: 沖縄に到着した日の様子をご紹介します！
@@ -29,8 +34,3 @@ link: https://www.instagram.com/p/DgrVWt6hGjQ/?img_index=1
 image: imi1.jpg
 title: 来日4か月（取材時）のアブロルさん。現在、沖縄の建設現場で施工管理として働いています。
 title_en: Four months after arriving in Japan, Abror was interviewed about his construction management job in Okinawa.
-
-link: https://www.facebook.com/photo?fbid=122233316276322283&set=a.122123554274322283
-image: uzbek.jpg
-title: 弊社のウズベキスタンでの取り組み☺️ウズベキスタン🇺🇿に通って５年ようやく少し形になってきました。
-title_en: Our company's initiatives in Uzbekistan ☺️. After traveling back and forth to Uzbekistan 🇺🇿 for five years, things are finally starting to take shape a bit.
