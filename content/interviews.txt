@@ -20,9 +20,9 @@ title: スリランカから沖縄へ。宿泊とビルクリーニングの仕�
 title_en: From Sri Lanka to Okinawa: Accommodation and Building Cleaning Work
 image: resortlife2.png
 
-# link: https://www.instagram.com/reel/DfWOQwlziBC/
-title: ウズベキスタンから来た2人。沖縄の設備会社で働く今
-title_en: Two from Uzbekistan: Working at an Okinawa Equipment Company
+link: https://www.instagram.com/p/DhMn5uElKNN/
+title: ウズベキスタンから沖縄へ。設備工事の現場で働く2人にインタビューしました
+title_en: From Uzbekistan to Okinawa: We interviewed two workers on a facility construction site.
 image: Thumbnail_v1.jpg
 
 # link: https://www.instagram.com/p/DfWm01FzFrd/
