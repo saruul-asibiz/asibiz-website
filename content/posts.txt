@@ -15,10 +15,10 @@
 #
 # The label under each picture (Facebook or Instagram) is chosen automatically from the link.
 
-link: https://www.instagram.com/p/Dg_jXdLvD3h/?img_index=1
-image: 1216A.png
-title: 外食業の「育成就労」受入れルールが公表されました。
-title_en: The acceptance rules for the 'Ikusei Shuro' (Training and Employment) program in the food service industry have been announced.
+link: https://www.instagram.com/p/DhPNmvapIgJ/
+image: policy-news-slide-1.png
+title: 【最近のニュース】特定技能・育成就労の運用方針が一部変更されました
+title_en: [Recent News] Operational policies for the "Specified Skilled Worker" and "Training and Employment" statuses have been partially revised.
 
 link: https://www.instagram.com/p/Dg9IPWIpYDh/
 image: S__753667.jpg
